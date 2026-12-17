@@ -22,8 +22,7 @@ jobs:
         with:
           github_user_name: lhamilton123056-blip
           outputs: |
-              dist/github-contribution-grid-snake.svg?color_snake=%239BAFD9&color_dots=%23101B35,%23203D68,%23315B91,%23526DAF,%23735DAD
-              dist/github-contribution-grid-snake-dark.svg?color_snake=%239BAFD9&color_dots=%23101B35,%23203D68,%23315B91,%23526DAF,%23735DAD
+            dist/test-blue-purple.svg?color_snake=%23B9C9FF&color_dots=%23101B35,%23203D68,%23315B91,%23735DAD,%239B70C9
 
       - name: Push Snake
         uses: crazy-max/ghaction-github-pages@v3.1.0
