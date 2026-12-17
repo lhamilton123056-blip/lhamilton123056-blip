@@ -3,7 +3,7 @@
 
 <img src="images-and-gifs/image.png" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=9BAFD9&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Interested+in+Quantum+Computing;Exploring+Mathematics+%26+Physics;Building+and+Learning+Every+Day" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=9BAFD9&center=true&vCenter=true&width=700&lines=Computer+Systems+Engineering+Student;Interested+in+Quantum+Computing;Exploring+Mathematics+%26+Physics;Building+and+Learning+Every+Day" />
 
 </div>
 
@@ -11,7 +11,7 @@
 
 ## About Me
 
-I'm a Computer Science Engineering student interested in software development, mathematics, physics and advanced computing.
+I'm a Computer Sistems Engineering student interested in software development, mathematics, physics and advanced computing.
 
 - Exploring Quantum Computing and Quantum Circuits.
 - Interested in Differential Equations and Electromagnetism.
