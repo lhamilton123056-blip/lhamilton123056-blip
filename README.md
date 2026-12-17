@@ -1,7 +1,7 @@
  
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:101820,50:263B56,100:635B91&text=Welcome%20to%20my%20GitHub&fontColor=FFFFFF&fontSize=35&fontAlignY=38&animation=fadeIn&desc=Computer%20Science%20%7C%20Mathematics%20%7C%20Physics&descAlignY=58&descSize=15" width="100%" />
+<img src="images-and-gifs/image.png" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=9BAFD9&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Interested+in+Quantum+Computing;Exploring+Mathematics+%26+Physics;Building+and+Learning+Every+Day" />
 
