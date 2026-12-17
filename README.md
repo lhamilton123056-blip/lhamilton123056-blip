@@ -64,7 +64,7 @@ I'm a Computer Science Engineering student interested in software development, m
 </div>
 
 <div align="center">
-  <img src="./profile-3d-contrib/profile-night-view.svg" width="100%">
+  <img src="./profile-3d-contrib/profile-customize.svg" width="100%">
 </div>
 
 ## GitHub Trophies
