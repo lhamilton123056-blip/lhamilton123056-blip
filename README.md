@@ -44,7 +44,7 @@ I'm a Computer Sistems Engineering student interested in software development, m
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=lhamilton123056-blip&show_icons=true&hide_border=true&bg_color=0D1117&title_color=9BAFD9&icon_color=8B9CF6&text_color=C9D1D9&rank_icon=github" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lhamilton123056-blip&layout=compact&hide_border=true&bg_color=0D1117&title_color=9BAFD9&text_color=C9D1D9" />
+
 
 </div>
 
@@ -54,12 +54,13 @@ I'm a Computer Sistems Engineering student interested in software development, m
   <img src="https://gitshine.com/graph?username=lhamilton123056-blip&bg_color=0D1117&color=9BAFD9&line=758BC4&point=FFFFFF&area=true&hide_border=true" width="100%" />
 </div>
 
-## Contribution Snake
+## Pac-Man Contribution Graph
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lhamilton123056-blip/lhamilton123056-blip/output/github-contribution-grid-snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/lhamilton123056-blip/lhamilton123056-blip/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lhamilton123056-blip/lhamilton123056-blip/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lhamilton123056-blip/lhamilton123056-blip/output/pacman-contribution-graph.svg">
+    <img src="https://raw.githubusercontent.com/lhamilton123056-blip/lhamilton123056-blip/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution graph">
   </picture>
 </div>
 
