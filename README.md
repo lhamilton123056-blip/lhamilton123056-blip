@@ -71,7 +71,7 @@ I'm a Computer Sistems Engineering student interested in software development, m
 ## GitHub Trophies
 
 <div align="center">
-  <img src="https://gitshine.com/trophy?username=lhamilton123056-blip&theme=onestar&no-frame=true&no-bg=true&column=4" width="100%" />
+  <img src="https://gitshine.com/trophy?username=lhamilton123056-blip&theme=aura&no-frame=true&no-bg=true&column=4" width="100%" />
 </div>
 
 ## Profile Overview
