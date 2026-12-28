@@ -38,16 +38,6 @@ I'm a Computer Sistems Engineering student interested in software development, m
 
 </div>
 
-## GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=lhamilton123056-blip&show_icons=true&hide_border=true&bg_color=0D1117&title_color=9BAFD9&icon_color=8B9CF6&text_color=C9D1D9&rank_icon=github" />
-
-
-
-</div>
-
 ## Contribution Activity
 
 <div align="center">
